@@ -1,0 +1,9 @@
+# tuomvirt49/nginx-configs
+*.log
+.DS_Store
+build/
+.env.local
+Thumbs.db
+.env.*.local
+.direnv/
+.idea/
